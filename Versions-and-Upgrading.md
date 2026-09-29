@@ -79,6 +79,8 @@ The last row is the body change: 2.0.0 answers from the headers and does not wai
 - a user name and password in the URL, and the same URL redirected to another host: 1.0.4 requested them; 2.0.0 makes no request.
 - a redirect loop: 1.0.4 made 11 requests (`request` follows 10 redirects), 2.0.0 made 21 (`fetch` follows 20). The 11 command line runs all differ because 1.0.4's command failed every time.
 
+These replays ran on Node 24.18.0. On Node 20.20.2 the results for 1.0.4 were the same. For 2.0.0, 13 calls never reached the server and answered `false` (3 fewer same answers, 13 fewer same request lines). The capture closes the server's connections after each call, and Node 20's `fetch` sent the next request on a closed connection and failed with `ECONNRESET`. 2.0.0 answers `false` for any request that fails.
+
 The golden file was only read; the repository's own golden test (`test/golden/golden.test.js`) checks the same 82 calls against every build, with each of these differences named as an exception.
 
 ## The command line

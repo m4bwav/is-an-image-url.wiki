@@ -6,7 +6,7 @@
 npm install is-an-image-url
 ```
 
-The package needs Node 20 or later (its `engines` field says `>=20`), and its continuous integration tests Node 20, 22, 24 and 26. It has no dependencies. The examples on this wiki ran on Node 24.18.0.
+The package needs Node 20 or later (its `engines` field says `>=20`), and its continuous integration tests Node 20, 22, 24 and 26. It has no dependencies. The examples on this wiki ran on Node 24.18.0. A second run on Node 20.20.2 printed the same, apart from the [proxy switches](Recipes#through-a-proxy) and the [replay of the 1.0.4 recording](Versions-and-Upgrading#checked-against-a-recording-of-104).
 
 Every package manager below installed 2.0.0 into an empty project, and the [Home](Home) example then printed the same three lines (`true`, `false`, `true`):
 

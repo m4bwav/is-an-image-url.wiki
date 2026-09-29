@@ -122,7 +122,7 @@ Each line starts a new Node process.
 
 ## Through a proxy
 
-The package uses the runtime's `fetch`, which in Node does not read `HTTP_PROXY` or `HTTPS_PROXY` unless told to. Turn it on with `NODE_USE_ENV_PROXY=1` or `node --use-env-proxy`:
+The package uses the runtime's `fetch`, which in Node does not read `HTTP_PROXY` or `HTTPS_PROXY` unless told to. On Node 24.18.0, turn it on with `NODE_USE_ENV_PROXY=1` or `node --use-env-proxy` (Node 20.20.2 has neither, see below):
 
 ```sh
 NODE_USE_ENV_PROXY=1 HTTP_PROXY=http://proxy.internal:3128 node check.mjs
@@ -142,7 +142,7 @@ Against a local stand-in proxy, it printed `true` with either switch, and `false
 CONNECT images.invalid:80
 ```
 
-So the proxy must allow `CONNECT` to port 80 as well as 443. The CHANGELOG says the switches exist only on the Node lines that have them; this was run on Node 24.18.0 only.
+So the proxy must allow `CONNECT` to port 80 as well as 443. The CHANGELOG says the switches exist only on the Node lines that have them. Node 20.20.2 has neither. With `NODE_USE_ENV_PROXY=1` the example printed `false` and the proxy received nothing, and `node --use-env-proxy` stopped with `bad option: --use-env-proxy` (exit code 9).
 
 ## On a server: untrusted URLs
 

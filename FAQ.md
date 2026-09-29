@@ -51,7 +51,7 @@ Not on its own. It requests whatever it is given, internal addresses included, a
 
 ## How do I use a proxy?
 
-Node's `fetch` ignores `HTTP_PROXY` and `HTTPS_PROXY` unless you start Node with `--use-env-proxy` or set `NODE_USE_ENV_PROXY=1` ([Recipes](Recipes#through-a-proxy)).
+Node's `fetch` ignores `HTTP_PROXY` and `HTTPS_PROXY` unless you start Node with `--use-env-proxy` or set `NODE_USE_ENV_PROXY=1` ([Recipes](Recipes#through-a-proxy)). Both worked on Node 24.18.0; Node 20.20.2 has neither.
 
 ## Can I set headers, such as a User-Agent?
 
