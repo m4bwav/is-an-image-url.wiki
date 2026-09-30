@@ -1,5 +1,3 @@
-# FAQ
-
 The repository has no issues yet, so these are the questions its behaviour raises. Each answer links to where it is shown.
 
 ## Why is my image URL `false`?

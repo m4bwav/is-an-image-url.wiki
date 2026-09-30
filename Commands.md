@@ -1,5 +1,3 @@
-# Commands
-
 The package installs one command, `is-an-image-url`. It takes one URL or file name, prints `true` or `false`, and exits 0 either way. It uses the same function as the library, so [How the answer is decided](How-The-Answer-Is-Decided) applies. The examples ran the published 2.0.0's `dist/cli.mjs` with Node 24.18.0; `https://example.com` stands for a local test server.
 
 ```console

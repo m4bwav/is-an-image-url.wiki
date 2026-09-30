@@ -1,5 +1,3 @@
-# How the answer is decided
-
 `isAnImageUrl` goes through these steps in order and stops at the first that gives an answer. The callback form and the Promise form follow the same steps.
 
 1. `''`, `null`, `undefined`, `0`, `NaN` and `false` are `false`.

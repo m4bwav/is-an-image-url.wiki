@@ -1,5 +1,3 @@
-# Edge cases and errors
-
 Most things that go wrong answer `false`. Only a wrong argument type and a cancelled check reach your code as an error.
 
 ## What answers false

@@ -1,5 +1,3 @@
-# Recipes
-
 Working patterns, each run against 2.0.0 with a local test server shown as `https://example.com`. On that server `/cat` is an image, `/about` a page, `/gone` a 404 served as `image/png`, `/never` never answers and `/slow?ms=N` answers with an image after N milliseconds.
 
 ## Check a list of URLs

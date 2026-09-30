@@ -1,5 +1,3 @@
-# Development
-
 The source is TypeScript in `src/`, built by tsdown into an ES module build, a CommonJS build, a declaration file for each and the command line tool. The repository's `AGENTS.md` holds the rules and every command; this page is the overview.
 
 ## Build and test

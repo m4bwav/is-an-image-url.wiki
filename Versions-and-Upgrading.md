@@ -1,5 +1,3 @@
-# Versions and upgrading
-
 ## Releases
 
 From the npm registry on 2026-09-28:

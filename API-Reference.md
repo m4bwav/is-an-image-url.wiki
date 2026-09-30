@@ -1,5 +1,3 @@
-# API reference
-
 The package exports one function, `isAnImageUrl`, in two forms: without a callback it returns a Promise, and with one it calls back, as 1.x did. The repository's golden tests check that both forms give the same answer for every recorded case. The rules behind the answer are on [How the answer is decided](How-The-Answer-Is-Decided).
 
 ## isAnImageUrl(url, options?)
