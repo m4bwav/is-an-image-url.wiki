@@ -86,7 +86,7 @@ The golden file was only read; the repository's own golden test (`test/golden/go
 | Version | `is-an-image-url cat.png` |
 |---|---|
 | 1.0.3 | prints `true`, exit 0 |
-| 1.0.4 | `TypeError: (options.help || "").replace is not a function`, exit 1 |
+| 1.0.4 | `TypeError: (options.help \|\| "").replace is not a function`, exit 1 |
 | 2.0.0 | prints `true`, exit 0 |
 
 1.0.4 failed the same way for `--help` and `--version`: meow 5 took the help text as a string, and 1.0.4 passed an array (from the repository's survey of 2026-09-25). 1.0.3's help text was a paragraph about why the package was written, a usage line and an example; it had no options. 2.0.0 added `--timeout`, `--help`, `--version` and exit code 2 for bad usage ([Commands](Commands)).
